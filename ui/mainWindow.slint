@@ -1,0 +1,38 @@
+export component MainWindow inherits Window {
+  title: "Remmon";
+  maximized: true;
+
+  MenuBar {
+    Menu {
+      title: @tr("File");
+      MenuItem {
+        title: @tr("Open");
+        activated => { file-open(); }
+        shortcut: @keys(Control + O);
+      }
+      MenuItem {
+        title: @tr("Monitoring");
+        activated => { monitoring(); }
+        shortcut: @keys(Control + N);
+      }
+      MenuItem {
+        title: @tr("Save");
+        activated => { save(); }
+        shortcut: @keys(Control + S);
+        enabled: saveEnabled;
+      }
+      MenuItem {
+        title: @tr("Exit");
+        activated => { exit(); }
+        shortcut: @keys(Control + Q);
+      }
+    }
+  }
+
+  property <bool> saveEnabled: false;
+
+  callback file-open();
+  callback monitoring();
+  callback save();
+  callback exit();
+}
