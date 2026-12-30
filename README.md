@@ -1,6 +1,8 @@
-![GitHub License](https://img.shields.io/github/license/dsst95/remmon)
 [![Build and test CI](https://github.com/dsst95/remmon/actions/workflows/rust_ci.yml/badge.svg)](https://github.com/dsst95/remmon/actions/workflows/rust_ci.yml)
-[![Build and deploy release](https://github.com/dsst95/remmon/actions/workflows/deploy_release.yml/badge.svg)](https://github.com/dsst95/remmon/actions/workflows/deploy_release.yml)
+[![Release](https://github.com/dsst95/remmon/actions/workflows/release.yml/badge.svg)](https://github.com/dsst95/remmon/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/dsst95/remmon?display_name=tag)](https://github.com/dsst95/remmon/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/dsst95/remmon/total)](https://github.com/dsst95/remmon/releases)
+[![License](https://img.shields.io/github/license/dsst95/remmon)](LICENSE)
 
 # Remmon
 
@@ -10,7 +12,8 @@ interface and is currently in active development.
 
 The application currently provides a localized desktop menu with file,
 monitoring, save, and exit actions. The underlying monitoring and analysis
-workflow is still being developed.
+workflow is still being developed. The application window uses the bundled
+Remmon icon.
 
 ## Features
 
@@ -19,6 +22,7 @@ workflow is still being developed.
 - Automatic locale selection with an English fallback
 - File, monitoring, save, and exit menu items
 - Native Wayland/femtovg renderer configuration
+- Bundled application icon
 
 The menu callbacks are an initial UI scaffold; the monitoring and analysis
 workflow is not yet implemented.
@@ -67,7 +71,7 @@ When changing translatable strings, use the workflow described in
 - Source: <https://github.com/dsst95/remmon>
 - CI workflow: <https://github.com/dsst95/remmon/actions/workflows/rust_ci.yml>
 - Release workflow:
-  <https://github.com/dsst95/remmon/actions/workflows/deploy_release.yml>
+  <https://github.com/dsst95/remmon/actions/workflows/release.yml>
 
 # Minimum Supported Rust Version (MSRV)
 
