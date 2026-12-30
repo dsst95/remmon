@@ -1,0 +1,39 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-12-30 10:23+0000\n"
+"PO-Revision-Date: 2026-12-30 11:40+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: ui/mainWindow.slint:7
+msgctxt "MainWindow"
+msgid "File"
+msgstr "Datei"
+
+#: ui/mainWindow.slint:9
+msgctxt "MainWindow"
+msgid "Open"
+msgstr "Öffnen"
+
+#: ui/mainWindow.slint:14
+msgctxt "MainWindow"
+msgid "Monitoring"
+msgstr ""
+
+#: ui/mainWindow.slint:19
+msgctxt "MainWindow"
+msgid "Save"
+msgstr "Speichern"
+
+#: ui/mainWindow.slint:25
+msgctxt "MainWindow"
+msgid "Exit"
+msgstr "Beenden"
