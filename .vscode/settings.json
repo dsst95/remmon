@@ -1,4 +1,5 @@
 {
+  "rust-analyzer.cfg.setTest": false,
   "rust-analyzer.runnables.test.overrideCommand": [
     "cargo",
     "llvm-cov",
